@@ -4,159 +4,281 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>남킹 — 소설가</title>
-<meta name="description" content="소설가 남킹(남원정). 순수 문학과 장르 문학을 쓴다. 출간한 책과 수상 이력.">
+<meta name="description" content="소설가 남킹(남원정). 순수 문학과 장르 문학을 쓴다. 출간한 책의 첫 문장과 수상 이력.">
+<meta name="theme-color" content="#12110e">
 <meta property="og:title" content="남킹 — 소설가">
 <meta property="og:description" content="순수 문학과 장르 문학을 쓴다.">
 <meta property="og:type" content="profile">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191813'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f3f1ea' font-family='serif'%3E%EB%82%A8%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://namwonjeong.github.io/">
+<meta property="og:image" content="https://namwonjeong.github.io/portrait.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312110e'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23ebe6da' font-family='serif'%3E%EB%82%A8%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+KR:wght@200;300;400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#f3f1ea; --ink:#191813; --soft:#6b675c; --rule:#cfcabb;
-    --label:11rem; --gap:3.5rem;
-  }
-  @media (prefers-color-scheme:dark){
-    :root{--paper:#131210; --ink:#e8e5da; --soft:#9a9587; --rule:#34322c;}
-    .portrait{filter:brightness(.86)}
+    --night:#12110e; --paper:#ebe6da; --ink:#1b1a15;
+    --ink-soft:#6a655a; --night-soft:#948e80;
+    --rule:rgba(27,26,21,.18); --night-rule:rgba(235,230,218,.14);
+    --accent:#8a3a28; --accent-night:#b9765f;
+    --latin:"Cormorant Garamond","Noto Serif KR",Georgia,serif;
+    --pad:clamp(1.5rem,5.5vw,6rem);
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  html{scroll-behavior:smooth;background:var(--night)}
   body{
     background:var(--paper);color:var(--ink);
     font-family:"Noto Serif KR","Nanum Myeongjo",Batang,serif;
-    font-weight:300;font-size:1.0625rem;line-height:1.95;
+    font-weight:300;font-size:1.0625rem;line-height:2;
     word-break:keep-all;overflow-wrap:anywhere;
-    -webkit-font-smoothing:antialiased;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   }
-  a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);transition:border-color .2s}
-  a:hover{border-color:var(--ink)}
-  a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
-  .wrap{max-width:58rem;margin:0 auto;padding:0 2rem}
-
-  nav{display:flex;justify-content:flex-end;gap:2rem;padding:2rem 0;font-size:.875rem;color:var(--soft)}
-  nav a{border-color:transparent}
-
-  header{
-    display:grid;grid-template-columns:var(--label) 1fr 14rem;column-gap:var(--gap);
-    align-items:end;padding:5rem 0 7rem;
+  ol,ul{list-style:none}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+  ::selection{background:var(--accent);color:var(--paper)}
+  /* 종이 결 */
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:.07;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
-  .who{grid-column:2}
-  h1{font-size:clamp(3.5rem,9vw,5.5rem);font-weight:300;line-height:1.15;letter-spacing:.12em}
-  .names{margin-top:.75rem;color:var(--soft);font-size:.875rem;letter-spacing:.08em}
-  .lead{margin-top:2.75rem;font-size:1.25rem;line-height:1.9}
-  .portrait{grid-column:3;width:100%;height:auto;display:block}
 
-  section{
-    display:grid;grid-template-columns:var(--label) 1fr;column-gap:var(--gap);
-    border-top:1px solid var(--rule);padding:4.5rem 0 5.5rem;
+  /* ── 표제면 ── */
+  .cover{
+    position:relative;min-height:100vh;min-height:100svh;
+    background:var(--night);color:var(--paper);overflow:hidden;
+    display:flex;flex-direction:column;justify-content:space-between;
+    padding:0 var(--pad);
   }
-  h2{font-size:.875rem;font-weight:400;color:var(--soft);letter-spacing:.3em}
-  .body{max-width:36rem}
-  .body p+p{margin-top:1.4em}
-
-  ol{list-style:none}
-  .books li{display:grid;grid-template-columns:4.5rem 1fr;padding:1.5rem 0;border-bottom:1px solid var(--rule)}
-  .books li:first-child{padding-top:0}
-  .books li:last-child{border-bottom:0;padding-bottom:0}
-  .year{color:var(--soft);font-size:.875rem;font-variant-numeric:tabular-nums}
-  .books .year{padding-top:.3rem}
-  .title{display:block;font-size:1.3rem;font-weight:400;line-height:1.6}
-  .meta{display:block;color:var(--soft);font-size:.875rem}
-
-  .awards li{display:grid;grid-template-columns:4.5rem 1fr;margin-bottom:1.35rem}
-  .awards li:last-child{margin-bottom:0}
-  .awards .year{padding-top:.15rem}
-  .awards .prize{display:block;line-height:1.75}
-
-  .links li+li{margin-top:.5rem}
-
-  footer{border-top:1px solid var(--rule);padding:2rem 0 4rem;color:var(--soft);font-size:.8125rem}
-
-  @media (max-width:52rem){
-    header{grid-template-columns:1fr;padding:2.5rem 0 4.5rem}
-    .who,.portrait{grid-column:1}
-    .portrait{grid-row:1;width:9rem;margin-bottom:2.5rem}
-    section{grid-template-columns:1fr;row-gap:2rem;padding:3.5rem 0 4rem}
+  .figure{position:absolute;top:0;bottom:0;right:0;width:54%}
+  .figure img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:contrast(1.12) brightness(.82)}
+  .figure::after{
+    content:"";position:absolute;inset:-2px;
+    background:
+      linear-gradient(90deg,var(--night) 0%,rgba(18,17,14,.72) 24%,rgba(18,17,14,0) 62%),
+      linear-gradient(180deg,rgba(18,17,14,.95) 0%,rgba(18,17,14,.6) 12%,rgba(18,17,14,0) 30%,rgba(18,17,14,0) 66%,rgba(18,17,14,.92) 100%),
+      radial-gradient(120% 90% at 55% 40%,rgba(18,17,14,0) 45%,rgba(18,17,14,.7) 100%);
   }
-  @media (max-width:30rem){
-    .wrap{padding:0 1.5rem}
-    nav{justify-content:flex-start;gap:1.5rem}
-    .books li,.awards li{grid-template-columns:3.5rem 1fr}
+  .bar{
+    position:relative;z-index:1;display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;
+    padding:2rem 0;border-bottom:1px solid var(--night-rule);
   }
+  .mark{font-family:var(--latin);font-style:italic;font-size:1.25rem;letter-spacing:.04em}
+  nav{display:flex;gap:clamp(1.25rem,3vw,3rem);font-size:.8125rem;letter-spacing:.22em}
+  nav a{color:#c9c3b3;transition:color .25s}
+  nav a:hover{color:var(--paper)}
+  .titling{position:relative;z-index:1;padding:4rem 0}
+  h1{font-weight:200;font-size:clamp(6rem,17vw,15rem);line-height:1;letter-spacing:.04em;margin-left:-.04em}
+  .latin{font-family:var(--latin);font-style:italic;font-weight:300;font-size:clamp(1.5rem,3vw,2.4rem);color:var(--night-soft);margin-top:1rem;line-height:1.3}
+  .lead{margin-top:2.75rem;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:2.1;padding-left:1.5rem;border-left:1px solid var(--accent-night)}
+  .foot{
+    position:relative;z-index:1;display:flex;justify-content:space-between;gap:1rem;
+    padding:1.5rem 0 2rem;font-size:.75rem;letter-spacing:.22em;color:var(--night-soft);
+  }
+
+  /* ── 공통 ── */
+  .page{padding:clamp(6rem,13vw,12rem) var(--pad)}
+  .grid{max-width:80rem;margin:0 auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(1rem,2.2vw,2.5rem)}
+  h2{grid-column:1/4;align-self:start;font-weight:400;font-size:.8125rem;letter-spacing:.42em;line-height:1.6}
+  h2 span{display:block;font-family:var(--latin);font-style:italic;font-weight:300;font-size:2.75rem;letter-spacing:0;line-height:1;margin-bottom:1rem;color:var(--accent)}
+
+  /* ── 작가 ── */
+  .statement{grid-column:4/13;font-weight:200;font-size:clamp(1.6rem,3.3vw,3rem);line-height:1.75;letter-spacing:-.01em}
+  .bio{grid-column:4/9;margin-top:4.5rem}
+  .facts{grid-column:10/13;margin-top:4.5rem;font-size:.875rem;line-height:1.8}
+  .facts div{border-top:1px solid var(--rule);padding:.9rem 0}
+  .facts dt{color:var(--ink-soft);font-size:.75rem;letter-spacing:.2em}
+
+  /* ── 책 ── */
+  #books{border-top:1px solid var(--rule)}
+  .shelf{grid-column:4/13}
+  .book{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr);column-gap:clamp(1.5rem,3vw,3.5rem);padding:5rem 0;border-top:1px solid var(--rule)}
+  .book:first-child{padding-top:0;border-top:0}
+  .book:last-child{padding-bottom:0}
+  .year{display:block;font-family:var(--latin);font-weight:300;font-size:3.25rem;line-height:1;font-variant-numeric:lining-nums}
+  h3{font-size:1.125rem;font-weight:600;line-height:1.7;margin-top:1.5rem}
+  .kind{font-size:.8125rem;color:var(--ink-soft);margin-top:.35rem;line-height:1.7}
+  blockquote{font-weight:200;font-size:clamp(1.4rem,2.4vw,2.15rem);line-height:1.9;text-wrap:pretty}
+  .source{margin-top:1.75rem;display:flex;align-items:center;gap:1rem;font-size:.75rem;letter-spacing:.2em;color:var(--ink-soft)}
+  .source::before{content:"";width:2.5rem;height:1px;background:var(--accent)}
+
+  /* ── 수상 ── */
+  .night{background:var(--night);color:var(--paper)}
+  .night h2 span{color:var(--accent-night)}
+  .honours{grid-column:4/13}
+  .group{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);column-gap:2rem;border-top:1px solid var(--night-rule);padding-top:2.5rem}
+  .group+.group{margin-top:4rem}
+  .group .year{color:var(--night-soft)}
+  .group li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2rem;padding:1.05rem 0;border-bottom:1px solid var(--night-rule);font-size:.9375rem;line-height:1.8}
+  .group li:first-child{padding-top:0}
+  .group li:last-child{border-bottom:0;padding-bottom:0}
+  .work{color:var(--night-soft);font-weight:300}
+
+  /* ── 다른 곳 ── */
+  .elsewhere{grid-column:4/13}
+  .elsewhere a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px solid var(--rule);padding:2rem 0;transition:color .25s,padding .35s}
+  .elsewhere li:first-child a{padding-top:0}
+  .elsewhere strong{font-weight:200;font-size:clamp(2rem,4.5vw,3.75rem);line-height:1.3}
+  .elsewhere em{font-family:var(--latin);font-size:1.125rem;color:var(--ink-soft)}
+  .elsewhere a:hover{color:var(--accent);padding-left:1rem}
+  footer{max-width:80rem;margin:8rem auto 0;display:flex;justify-content:space-between;gap:1rem;font-size:.75rem;letter-spacing:.2em;color:var(--ink-soft)}
+
+  /* ── 나타남 ── */
+  .js .rise{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .js .rise.seen{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .rise{opacity:1;transform:none;transition:none}
+  }
+
+  @media (max-width:68rem){
+    h2,.statement,.shelf,.honours,.elsewhere{grid-column:1/13}
+    h2{margin-bottom:3.5rem}
+    .bio{grid-column:1/9}
+    .facts{grid-column:9/13}
+  }
+  @media (max-width:46rem){
+    body{font-size:1rem}
+    .cover{justify-content:flex-start}
+    .figure{position:relative;width:auto;height:68svh;margin:0 calc(-1 * var(--pad));order:1}
+    .figure::after{background:linear-gradient(180deg,var(--night) 0%,rgba(18,17,14,0) 18%,rgba(18,17,14,0) 55%,var(--night) 100%)}
+    .bar{order:0;flex-direction:column;gap:.75rem;padding:1.5rem 0}
+    .titling{order:2;margin-top:-7rem;padding:0 0 3rem}
+    .foot{order:3}
+    .bio,.facts{grid-column:1/13}
+    .facts{margin-top:3rem}
+    .book{grid-template-columns:1fr;row-gap:2rem;padding:4rem 0}
+    .group{grid-template-columns:1fr;row-gap:1.5rem}
+    .group li{grid-template-columns:1fr}
+    footer{flex-direction:column}
+  }
+  @media print{body::after{display:none}.js .rise{opacity:1;transform:none}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="wrap">
 
-<nav aria-label="차례">
-  <a href="#writer">작가</a>
-  <a href="#books">책</a>
-  <a href="#awards">수상</a>
-  <a href="#elsewhere">다른 곳</a>
-</nav>
+<header class="cover">
+  <div class="bar">
+    <span class="mark">Nam King</span>
+    <nav aria-label="차례">
+      <a href="#writer">작가</a>
+      <a href="#books">책</a>
+      <a href="#awards">수상</a>
+      <a href="#elsewhere">다른 곳</a>
+    </nav>
+  </div>
 
-<header>
-  <div class="who">
+  <div class="figure"><img src="portrait.jpg" width="1400" height="1750" alt="소설가 남킹" fetchpriority="high"></div>
+
+  <div class="titling">
     <h1>남킹</h1>
-    <p class="names">남원정 · Thomas Nam</p>
+    <p class="latin">Thomas Nam · 남원정</p>
     <p class="lead">소설을 쓴다.<br>순수 문학과 장르 문학을 함께 쓴다.</p>
   </div>
-  <img class="portrait" src="portrait.jpg" width="720" height="900" alt="소설가 남킹">
+
+  <div class="foot"><span>소설가</span><span>부산, 1964</span></div>
 </header>
 
 <main>
-<section id="writer">
-  <h2>작가</h2>
-  <div class="body">
-    <p>1964년 부산에서 태어났다. 서른 해 동안 커피를 연구하고 프로그램을 짰다. 은퇴한 뒤에 전업 작가가 되었다.</p>
-    <p>작품의 바탕에는 쇼펜하우어와 불교 철학에서 받은 허무의 감각이 있다. 문장을 해체하는 실험적인 소설을 쓰고, 첩보와 연애담이 뒤섞인 SF 같은 통속적인 이야기도 쓴다.</p>
+<section class="page" id="writer">
+  <div class="grid">
+    <h2><span>I</span>작가</h2>
+    <p class="statement rise">작품의 바탕에는 쇼펜하우어와 불교 철학에서 받은 허무의 감각이 있다.</p>
+    <p class="bio rise">서른 해 동안 커피를 연구하고 프로그램을 짰다. 은퇴한 뒤에 전업 작가가 되었다. 문장을 해체하는 실험적인 소설을 쓰고, 첩보와 연애담이 뒤섞인 SF 같은 통속적인 이야기도 쓴다.</p>
+    <dl class="facts rise">
+      <div><dt>출생</dt><dd>1964년, 부산</dd></div>
+      <div><dt>전직</dt><dd>커피 연구원, 프로그래머</dd></div>
+      <div><dt>첫 책</dt><dd>《그리움에 관하여》, 2019</dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="books">
-  <h2>책</h2>
-  <ol class="body books">
-    <li><span class="year">2025</span><div><span class="title">주얼리의 나라</span><span class="meta">장편소설 · 청년정신</span></div></li>
-    <li><span class="year">2025</span><div><span class="title">바티칸의 최종병기</span><span class="meta">장편소설 · 서랍의 날씨</span></div></li>
-    <li><span class="year">2024</span><div><span class="title">미지행성 코드네임 마르4469b</span><span class="meta">장편소설 · 서랍의 날씨</span></div></li>
-    <li><span class="year">2019</span><div><span class="title">슬픈 예감은 틀리지 않는다</span><span class="meta">단편소설집 · 렛츠북</span></div></li>
-    <li><span class="year">2019</span><div><span class="title">그리움에 관하여</span><span class="meta">단편소설집 · 렛츠북</span></div></li>
-  </ol>
+<section class="page" id="books">
+  <div class="grid">
+    <h2><span>II</span>책</h2>
+    <ol class="shelf">
+      <li class="book rise">
+        <div><span class="year">2025</span><h3>주얼리의 나라</h3><p class="kind">장편소설<br>청년정신</p></div>
+        <div><blockquote>권력은 거울과 같다. 그것은 한 사람의 가장 깊은 욕망을 비추고, 감춰진 야망을 증폭시킨다.</blockquote><p class="source">서문의 첫 문장</p></div>
+      </li>
+      <li class="book rise">
+        <div><span class="year">2025</span><h3>바티칸의 최종병기</h3><p class="kind">장편소설<br>서랍의 날씨</p></div>
+        <div><blockquote>아주 오래전, 유럽 변방의 어느 조용한 시골에 파벨이라는 80대 노인이 살고 있었다.</blockquote><p class="source">첫 문장</p></div>
+      </li>
+      <li class="book rise">
+        <div><span class="year">2024</span><h3>미지행성 코드네임 마르4469b</h3><p class="kind">장편소설<br>서랍의 날씨</p></div>
+        <div><blockquote>가느다란, 그러나 집요한 전자음이 의식의 가장자리를 파고들었다.</blockquote><p class="source">첫 문장</p></div>
+      </li>
+      <li class="book rise">
+        <div><span class="year">2019</span><h3>슬픈 예감은 틀리지 않는다</h3><p class="kind">단편소설집<br>렛츠북</p></div>
+        <div><blockquote>“다시 만나지 않았으면 좋겠네요.” 여자는 작별을 고했다.</blockquote><p class="source">「다시 만나지 않기를」의 첫 문장</p></div>
+      </li>
+      <li class="book rise">
+        <div><span class="year">2019</span><h3>그리움에 관하여</h3><p class="kind">단편소설집<br>렛츠북</p></div>
+        <div><blockquote>인생을 마무리할 시점이 되자, 변한 것 중 하나는, 흥미로운 일이 그다지 없다는 게다.</blockquote><p class="source">표제작의 첫 문장</p></div>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<section id="awards">
-  <h2>수상</h2>
-  <ol class="body awards">
-    <li><span class="year">2026</span><div><span class="prize">제3회 무안문학상 소설상</span><span class="meta">「인간의 지분」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">제27회 도산안창호 글짓기 공모 대상</span><span class="meta">「빗자루를 든 조형가(造形家), 영혼의 비례를 묻다」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">제1회 고운숨결문학상 우수상</span><span class="meta">「멎어 있던 숨이 다시 흐를 때」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">제4회 직지콘텐츠 공모전 수필 부문 우수상</span><span class="meta">「본질을 향한 곧은 응시」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">제8회 밀크T 창작동화 공모전 청소년 부문 단편소설 우수상</span><span class="meta">「각성」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">제40회 별망성백일장 산문 부문 장려상</span><span class="meta">「비가 오는 날이면」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">전국 민촌백일장 수필 장려상</span><span class="meta">「네 개의 창」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">제1회 Daum AI 숏드라마 시나리오 공모전 당선</span><span class="meta">「말자씨는 반품불가」</span></div></li>
-    <li><span class="year">2026</span><div><span class="prize">Meta와 함께하는 AI 페스티벌 「AI로 그려낸 가족 이야기」 장려상</span></div></li>
-    <li><span class="year">2025</span><div><span class="prize">제12회 경북일보 청송객주문학대전 단편소설 은상</span><span class="meta">「어느 괴물의 해부학」</span></div></li>
-    <li><span class="year">2019</span><div><span class="prize">한국 미니픽션 작가회 신인상</span><span class="meta">《슬픈 예감은 틀리지 않는다》</span></div></li>
-    <li><span class="year">2019</span><div><span class="prize">서정문학 소설 부문 신인상</span><span class="meta">「거미줄에 관한 단상」</span></div></li>
-    <li><span class="year">2019</span><div><span class="prize">월간 한국인 콘테스트 소설 부문 금상</span><span class="meta">「사우나와 옥상」</span></div></li>
-  </ol>
+<section class="page night" id="awards">
+  <div class="grid">
+    <h2><span>III</span>수상</h2>
+    <div class="honours">
+      <div class="group rise">
+        <span class="year">2026</span>
+        <ul>
+          <li><span>제3회 무안문학상 소설상</span><span class="work">「인간의 지분」</span></li>
+          <li><span>제27회 도산안창호 글짓기 공모 대상</span><span class="work">「빗자루를 든 조형가(造形家), 영혼의 비례를 묻다」</span></li>
+          <li><span>제1회 고운숨결문학상 우수상</span><span class="work">「멎어 있던 숨이 다시 흐를 때」</span></li>
+          <li><span>제4회 직지콘텐츠 공모전 수필 부문 우수상</span><span class="work">「본질을 향한 곧은 응시」</span></li>
+          <li><span>제8회 밀크T 창작동화 공모전 청소년 부문 단편소설 우수상</span><span class="work">「각성」</span></li>
+          <li><span>제40회 별망성백일장 산문 부문 장려상</span><span class="work">「비가 오는 날이면」</span></li>
+          <li><span>전국 민촌백일장 수필 장려상</span><span class="work">「네 개의 창」</span></li>
+          <li><span>제1회 Daum AI 숏드라마 시나리오 공모전 당선</span><span class="work">「말자씨는 반품불가」</span></li>
+          <li><span>Meta와 함께하는 AI 페스티벌 장려상</span><span class="work">「AI로 그려낸 가족 이야기」</span></li>
+        </ul>
+      </div>
+      <div class="group rise">
+        <span class="year">2025</span>
+        <ul>
+          <li><span>제12회 경북일보 청송객주문학대전 단편소설 은상</span><span class="work">「어느 괴물의 해부학」</span></li>
+        </ul>
+      </div>
+      <div class="group rise">
+        <span class="year">2019</span>
+        <ul>
+          <li><span>한국 미니픽션 작가회 신인상</span><span class="work">《슬픈 예감은 틀리지 않는다》</span></li>
+          <li><span>서정문학 소설 부문 신인상</span><span class="work">「거미줄에 관한 단상」</span></li>
+          <li><span>월간 한국인 콘테스트 소설 부문 금상</span><span class="work">「사우나와 옥상」</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="elsewhere">
-  <h2>다른 곳</h2>
-  <ul class="body links" style="list-style:none">
-    <li><a href="https://brunch.co.kr/@namking">브런치</a></li>
-    <li><a href="https://linktr.ee/namking">링크트리</a></li>
-  </ul>
+<section class="page" id="elsewhere">
+  <div class="grid">
+    <h2><span>IV</span>다른 곳</h2>
+    <ul class="elsewhere rise">
+      <li><a href="https://brunch.co.kr/@namking"><strong>브런치</strong><em>brunch.co.kr/@namking</em></a></li>
+      <li><a href="https://linktr.ee/namking"><strong>링크트리</strong><em>linktr.ee/namking</em></a></li>
+    </ul>
+  </div>
+  <footer><span>© 2026 남킹</span><a href="#">맨 위로</a></footer>
 </section>
 </main>
 
-<footer>© 2026 남킹</footer>
-
-</div>
+<script>
+  (function(){
+    var els=document.querySelectorAll('.rise');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('seen')});return}
+    var io=new IntersectionObserver(function(list){
+      list.forEach(function(x){if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}});
+    },{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
 </body>
 </html>
