@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>남킹이 좋아하는 것들</title>
-<meta name="description" content="소설가 남킹이 좋아하는 음악. Kwoon, When the flowers were singing.">
+<meta name="description" content="소설가 남킹이 좋아하는 음악과 영화. Kwoon, 영화 미션.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+KR:wght@200;300;400;600&display=swap" rel="stylesheet">
@@ -35,6 +35,7 @@
 
   /* 좋아하는 것 하나가 한 화면. 다음 것은 section.screen 을 아래에 더한다. */
   .screen{
+    position:relative;
     min-height:100vh;min-height:100svh;
     display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
     column-gap:clamp(3rem,8vw,9rem);
@@ -43,7 +44,7 @@
   .text{max-width:36rem;justify-self:center}
   .kind{font-size:.75rem;letter-spacing:.3em;color:var(--accent);display:flex;align-items:center;gap:1rem}
   .kind::after{content:"";width:3rem;height:1px;background:var(--accent)}
-  h1{font-family:var(--latin);font-style:italic;font-weight:300;font-size:clamp(4rem,9vw,8rem);line-height:1;margin-top:1.25rem}
+  h1,h2{font-family:var(--latin);font-style:italic;font-weight:300;font-size:clamp(4rem,9vw,8rem);line-height:1;margin-top:1.25rem}
   .album{font-family:var(--latin);font-style:italic;font-size:clamp(1.15rem,1.8vw,1.5rem);color:var(--soft);margin-top:.75rem;line-height:1.4}
   .story{margin-top:2rem;color:var(--body)}
   .story p + p{margin-top:1.1em}
@@ -53,7 +54,19 @@
   .links a{border-bottom:1px solid var(--rule);padding-bottom:.25rem;transition:color .25s,border-color .25s}
   .links a:hover{color:var(--paper);border-color:var(--accent)}
 
+  .next{position:absolute;right:var(--pad);bottom:1.25rem;font-size:.75rem;letter-spacing:.3em;color:var(--soft)}
+  .next:hover{color:var(--paper)}
+  .film{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#12110e;padding-top:4rem;padding-bottom:4rem}
+  .film .text{grid-column:2;grid-row:1}
+  .film .listen{grid-column:1;grid-row:1;width:100%}
+  .film h2{font-family:"Noto Serif KR",serif;font-style:normal;font-weight:200;font-size:clamp(3.5rem,7vw,6rem);line-height:1.2}
+  .film .listen iframe{width:100%;height:auto;aspect-ratio:16/9}
+  .caption{margin-top:1.25rem;font-family:var(--latin);font-style:italic;font-size:1.1rem;color:var(--soft)}
+
   @media (max-width:60rem){
+    .film{grid-template-columns:minmax(0,1fr)}
+    .film .text,.film .listen{grid-column:1;grid-row:auto}
+    .next{position:static;grid-column:1}
     .screen{grid-template-columns:minmax(0,1fr);row-gap:3.5rem;justify-items:center;padding-top:8.5rem}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -87,6 +100,28 @@
         <a href="https://www.kwoonmusic.com/" target="_blank" rel="noopener">공식 사이트</a>
         <a href="https://kwoon.bandcamp.com/album/when-the-flowers-were-singing" target="_blank" rel="noopener">앨범 사기</a>
       </p>
+    </div>
+    <a class="next" href="#mission">다음 · 영화</a>
+  </section>
+
+  <section class="screen film" id="mission">
+    <div class="text">
+      <p class="kind">영화</p>
+      <h2>미션</h2>
+      <p class="album"><span lang="en">The Mission</span>, 1986</p>
+      <div class="story">
+        <p>롤랑 조페가 만들고 로버트 드 니로와 제러미 아이언스가 나온다. 18세기 남아메리카, 예수회 신부들이 폭포를 기어올라 과라니 사람들의 숲으로 들어간다.</p>
+        <p>가브리엘 신부는 숲에 혼자 앉아 오보에를 분다. 활을 든 사람들이 둘러서는데도 그는 손가락을 멈추지 않는다. 목숨을 맡긴 것이 저 가느다란 소리 하나라는 게 나는 볼 때마다 아찔하다.</p>
+        <p>노예 사냥꾼이던 멘도자는 제 갑옷과 칼을 그물에 담아 끌고 절벽을 오른다. 마침내 원주민이 밧줄을 끊어 주면 그는 진흙투성이 얼굴로 운다. 그 자리에서는 나도 목이 멘다.</p>
+        <p>그리고 음악이 있다. 엔니오 모리코네는 음악을 넣기 전의 필름을 보고, 손을 댔다가는 망치겠다며 물러서려 했다고 한다. 그러고서 쓴 것이 이 곡들이다. 오보에 선율 위로 합창과 북이 차례로 얹히면 영화가 끝난 뒤에도 한참을 일어나지 못한다.</p>
+      </div>
+    </div>
+
+    <div class="listen">
+      <iframe title="엔니오 모리코네, Gabriel's Oboe 듣기" loading="lazy"
+        src="https://www.youtube-nocookie.com/embed/lArnKBTe82I?rel=0"
+        allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p class="caption" lang="en">Ennio Morricone, Gabriel's Oboe</p>
     </div>
   </section>
 </main>
