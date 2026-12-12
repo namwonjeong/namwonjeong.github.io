@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>남킹 — 소설가</title>
+<meta name="description" content="소설가 남킹(남원정). 순수 문학과 장르 문학을 쓴다. 출간한 책과 수상 이력.">
+<meta property="og:title" content="남킹 — 소설가">
+<meta property="og:description" content="순수 문학과 장르 문학을 쓴다.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191813'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f3f1ea' font-family='serif'%3E%EB%82%A8%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f3f1ea; --ink:#191813; --soft:#6b675c; --rule:#cfcabb;
+    --label:11rem; --gap:3.5rem;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--paper:#131210; --ink:#e8e5da; --soft:#9a9587; --rule:#34322c;}
+    .portrait{filter:brightness(.86)}
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:"Noto Serif KR","Nanum Myeongjo",Batang,serif;
+    font-weight:300;font-size:1.0625rem;line-height:1.95;
+    word-break:keep-all;overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);transition:border-color .2s}
+  a:hover{border-color:var(--ink)}
+  a:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+  .wrap{max-width:58rem;margin:0 auto;padding:0 2rem}
+
+  nav{display:flex;justify-content:flex-end;gap:2rem;padding:2rem 0;font-size:.875rem;color:var(--soft)}
+  nav a{border-color:transparent}
+
+  header{
+    display:grid;grid-template-columns:var(--label) 1fr 14rem;column-gap:var(--gap);
+    align-items:end;padding:5rem 0 7rem;
+  }
+  .who{grid-column:2}
+  h1{font-size:clamp(3.5rem,9vw,5.5rem);font-weight:300;line-height:1.15;letter-spacing:.12em}
+  .names{margin-top:.75rem;color:var(--soft);font-size:.875rem;letter-spacing:.08em}
+  .lead{margin-top:2.75rem;font-size:1.25rem;line-height:1.9}
+  .portrait{grid-column:3;width:100%;height:auto;display:block}
+
+  section{
+    display:grid;grid-template-columns:var(--label) 1fr;column-gap:var(--gap);
+    border-top:1px solid var(--rule);padding:4.5rem 0 5.5rem;
+  }
+  h2{font-size:.875rem;font-weight:400;color:var(--soft);letter-spacing:.3em}
+  .body{max-width:36rem}
+  .body p+p{margin-top:1.4em}
+
+  ol{list-style:none}
+  .books li{display:grid;grid-template-columns:4.5rem 1fr;padding:1.5rem 0;border-bottom:1px solid var(--rule)}
+  .books li:first-child{padding-top:0}
+  .books li:last-child{border-bottom:0;padding-bottom:0}
+  .year{color:var(--soft);font-size:.875rem;font-variant-numeric:tabular-nums}
+  .books .year{padding-top:.3rem}
+  .title{display:block;font-size:1.3rem;font-weight:400;line-height:1.6}
+  .meta{display:block;color:var(--soft);font-size:.875rem}
+
+  .awards li{display:grid;grid-template-columns:4.5rem 1fr;margin-bottom:1.35rem}
+  .awards li:last-child{margin-bottom:0}
+  .awards .year{padding-top:.15rem}
+  .awards .prize{display:block;line-height:1.75}
+
+  .links li+li{margin-top:.5rem}
+
+  footer{border-top:1px solid var(--rule);padding:2rem 0 4rem;color:var(--soft);font-size:.8125rem}
+
+  @media (max-width:52rem){
+    header{grid-template-columns:1fr;padding:2.5rem 0 4.5rem}
+    .who,.portrait{grid-column:1}
+    .portrait{grid-row:1;width:9rem;margin-bottom:2.5rem}
+    section{grid-template-columns:1fr;row-gap:2rem;padding:3.5rem 0 4rem}
+  }
+  @media (max-width:30rem){
+    .wrap{padding:0 1.5rem}
+    nav{justify-content:flex-start;gap:1.5rem}
+    .books li,.awards li{grid-template-columns:3.5rem 1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav aria-label="차례">
+  <a href="#writer">작가</a>
+  <a href="#books">책</a>
+  <a href="#awards">수상</a>
+  <a href="#elsewhere">다른 곳</a>
+</nav>
+
+<header>
+  <div class="who">
+    <h1>남킹</h1>
+    <p class="names">남원정 · Thomas Nam</p>
+    <p class="lead">소설을 쓴다.<br>순수 문학과 장르 문학을 함께 쓴다.</p>
+  </div>
+  <img class="portrait" src="portrait.jpg" width="720" height="900" alt="소설가 남킹">
+</header>
+
+<main>
+<section id="writer">
+  <h2>작가</h2>
+  <div class="body">
+    <p>1964년 부산에서 태어났다. 서른 해 동안 커피를 연구하고 프로그램을 짰다. 은퇴한 뒤에 전업 작가가 되었다.</p>
+    <p>작품의 바탕에는 쇼펜하우어와 불교 철학에서 받은 허무의 감각이 있다. 문장을 해체하는 실험적인 소설을 쓰고, 첩보와 연애담이 뒤섞인 SF 같은 통속적인 이야기도 쓴다.</p>
+  </div>
+</section>
+
+<section id="books">
+  <h2>책</h2>
+  <ol class="body books">
+    <li><span class="year">2025</span><div><span class="title">주얼리의 나라</span><span class="meta">장편소설 · 청년정신</span></div></li>
+    <li><span class="year">2025</span><div><span class="title">바티칸의 최종병기</span><span class="meta">장편소설 · 서랍의 날씨</span></div></li>
+    <li><span class="year">2024</span><div><span class="title">미지행성 코드네임 마르4469b</span><span class="meta">장편소설 · 서랍의 날씨</span></div></li>
+    <li><span class="year">2019</span><div><span class="title">슬픈 예감은 틀리지 않는다</span><span class="meta">단편소설집 · 렛츠북</span></div></li>
+    <li><span class="year">2019</span><div><span class="title">그리움에 관하여</span><span class="meta">단편소설집 · 렛츠북</span></div></li>
+  </ol>
+</section>
+
+<section id="awards">
+  <h2>수상</h2>
+  <ol class="body awards">
+    <li><span class="year">2026</span><div><span class="prize">제3회 무안문학상 소설상</span><span class="meta">「인간의 지분」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">제27회 도산안창호 글짓기 공모 대상</span><span class="meta">「빗자루를 든 조형가(造形家), 영혼의 비례를 묻다」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">제1회 고운숨결문학상 우수상</span><span class="meta">「멎어 있던 숨이 다시 흐를 때」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">제4회 직지콘텐츠 공모전 수필 부문 우수상</span><span class="meta">「본질을 향한 곧은 응시」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">제8회 밀크T 창작동화 공모전 청소년 부문 단편소설 우수상</span><span class="meta">「각성」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">제40회 별망성백일장 산문 부문 장려상</span><span class="meta">「비가 오는 날이면」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">전국 민촌백일장 수필 장려상</span><span class="meta">「네 개의 창」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">제1회 Daum AI 숏드라마 시나리오 공모전 당선</span><span class="meta">「말자씨는 반품불가」</span></div></li>
+    <li><span class="year">2026</span><div><span class="prize">Meta와 함께하는 AI 페스티벌 「AI로 그려낸 가족 이야기」 장려상</span></div></li>
+    <li><span class="year">2025</span><div><span class="prize">제12회 경북일보 청송객주문학대전 단편소설 은상</span><span class="meta">「어느 괴물의 해부학」</span></div></li>
+    <li><span class="year">2019</span><div><span class="prize">한국 미니픽션 작가회 신인상</span><span class="meta">《슬픈 예감은 틀리지 않는다》</span></div></li>
+    <li><span class="year">2019</span><div><span class="prize">서정문학 소설 부문 신인상</span><span class="meta">「거미줄에 관한 단상」</span></div></li>
+    <li><span class="year">2019</span><div><span class="prize">월간 한국인 콘테스트 소설 부문 금상</span><span class="meta">「사우나와 옥상」</span></div></li>
+  </ol>
+</section>
+
+<section id="elsewhere">
+  <h2>다른 곳</h2>
+  <ul class="body links" style="list-style:none">
+    <li><a href="https://brunch.co.kr/@namking">브런치</a></li>
+    <li><a href="https://linktr.ee/namking">링크트리</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>© 2026 남킹</footer>
+
+</div>
+</body>
+</html>
